@@ -16,7 +16,7 @@ client.slash_commands = new Collection();
 client.aliases = new Collection();
 client.events = new Collection();
 client.categories = fs.readdirSync("./commands");
-client.footer = { text: "discord.gg/uhq", iconURL: "https://cdn.discordapp.com/attachments/1227729283691188254/1228404957057650748/Uhq.png?ex=662bec44&is=66197744&hm=51f28c33b7291173b04069162357c43548e27671bf4a9a15019c11a4c1018a42&"}
+client.footer = { text: "discord.gg/Ns26dEmC2Y", iconURL: "https://cdn.discordapp.com/attachments/1227729283691188254/1228404957057650748/Uhq.png?ex=662bec44&is=66197744&hm=51f28c33b7291173b04069162357c43548e27671bf4a9a15019c11a4c1018a42&"}
 
 
 module.exports = client;

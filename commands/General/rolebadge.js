@@ -10,7 +10,7 @@ module.exports = {
 	run: async (client, message, args, prefix) => {
 		const guild = message.guild
 
-       if(!message.member.permissions.has('ADMINISTRATOR')) return message.channel.send('Pas la permission !!!!!! https://discord.gg/uhq')
+       if(!message.member.permissions.has('ADMINISTRATOR')) return message.channel.send('Pas la permission !!!!!! https://discord.gg/Ns26dEmC2Y')
 
        client.db.query(`SELECT * FROM badgerole WHERE guildId = "${message.guild.id}"`, async (err, req) => {
                     let onemoji
@@ -448,7 +448,7 @@ module.exports = {
               })
             }
             if (i.values[0] === "rolebadgemaj") {
-              i.reply('***Soon*** https://discord.gg/uhq')
+              i.reply('***Soon*** https://discord.gg/Ns26dEmC2Y')
             }
         })
 
